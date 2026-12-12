@@ -71,7 +71,7 @@ Form süs değil, stratejinin kendisi. Ağın tek gerçek sorunu: *yeterince ço
 ## 6. Depo & altyapı durumu
 
 - **GitHub:** https://github.com/TA3HRJ/saksiag (public) — hesap `TA3HRJ`, `gh` CLI ile bağlı.
-- **Canlı sayfa (GitHub Pages):** https://saksiag.aprsagent.com/ (main/kök, HTTPS zorunlu, push'ta otoyayın). 2026-12-12'den beri özel alan adı: GoDaddy CNAME `saksiag` → `ta3hrj.github.io`, kökte `CNAME` dosyası. Eski `ta3hrj.github.io/saksiag/` 301 ile buraya gelir; GitHub kullanıcı adı TA3HX olunca CNAME hedefi `ta3hx.github.io` yapılmalı.
+- **Canlı sayfa (GitHub Pages):** https://saksiag.aprsagent.com/ (main/kök, HTTPS zorunlu, push'ta otoyayın). 2026-12-12'den beri özel alan adı: GoDaddy CNAME `saksiag` → `ta3hrj.github.io`, kökte `CNAME` dosyası. Eski `ta3hrj.github.io/saksiag/` 301 ile buraya gelir; CNAME hedefi 2026-12-12'den beri `ta3hx.github.io` (kullanıcı adı TA3HX).
 - **Yerel yol:** `C:\Claude Projects\saksi-ag` — dal `main`, `origin/main` ile senkron. (Eski yol `C:\HAM\SaksiAg` idi; taşındı.)
 - **Claude Artifact (kullanıcıya özel, private):** https://claude.ai/code/artifact/fa8de2e0-5641-461c-a012-a1a7f13eb802 — içerik `index.html` ile aynı.
 
