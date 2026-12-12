@@ -6,7 +6,7 @@ SaksıAğ; balkonlardaki akıllı saksıları **LoRa mesh** ile birbirine bağla
 
 > ⚠️ **Durum:** Bu bir **erken konsept taslağıdır.** Teknik değerler (menzil, band, güç bütçesi, maliyet) tahminidir ve bir pilot öncesi doğrulanmalıdır.
 
-🌐 **Canlı konsept sayfası:** <https://ta3hrj.github.io/saksiag/> — ya da depodaki [`index.html`](index.html) dosyasını yerelde açın.
+🌐 **Canlı konsept sayfası:** <https://saksiag.aprsagent.com/> — ya da depodaki [`index.html`](index.html) dosyasını yerelde açın.
 
 ---
 

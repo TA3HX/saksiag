@@ -3,7 +3,7 @@
 Türkçe konuş. Kullanıcı Türkçe çalışıyor.
 
 SaksıAğ — balkondaki akıllı saksıları LoRa mesh ile birbirine bağlayan açık donanım çevre ve afet
-ağı **fikri**. Canlı: <https://ta3hrj.github.io/saksiag/> · Depo: `TA3HRJ/saksiag`
+ağı **fikri**. Canlı: <https://saksiag.aprsagent.com/> · Depo: `TA3HRJ/saksiag`
 
 ## Durum: erken konsept — kod ve donanım yok
 
